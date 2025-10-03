@@ -13,5 +13,7 @@ namespace StudentDiary.Services.Interfaces
         Task<(bool Success, string Message)> UpdateProfilePictureAsync(int userId, string imagePath);
         string HashPassword(string password);
         bool VerifyPassword(string password, string hash);
+
+
     }
 }
