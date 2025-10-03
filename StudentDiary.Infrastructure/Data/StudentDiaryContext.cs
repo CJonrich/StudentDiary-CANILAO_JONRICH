@@ -27,6 +27,7 @@ namespace StudentDiary.Infrastructure.Data
 
             // DiaryEntry configuration
             modelBuilder.Entity<DiaryEntry>(entity =>
+
             {
                 entity.HasKey(e => e.Id);
                 entity.Property(e => e.CreatedDate).HasDefaultValueSql("datetime('now')");
